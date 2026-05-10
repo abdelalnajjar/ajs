@@ -1,0 +1,5 @@
+account "data.json"
+print balance
+monitor TSLA
+buy $1000 TSLA at $300
+sell $1000 TSLA at $330

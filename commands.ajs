@@ -1,0 +1,7 @@
+account "data.json"
+Balance is $1000
+name is "abood"
+buy $1000 TSLA at $300
+sell $1000 TSLA at $500
+print balance
+monitor TSLA
